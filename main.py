@@ -10,6 +10,7 @@ LINE = (
 
 def main():
     # The reply existed; only the sending was purely imaginary.
+    # Finisher revision: keep the excuse to one line, exactly as gated.
     folder = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(folder, exist_ok=True)
     with open(os.path.join(folder, "entry.txt"), "w", encoding="utf-8", newline="\n") as handle:
